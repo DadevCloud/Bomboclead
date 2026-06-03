@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Bomboclead.App.Views.Auth.LoginPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Iniciar sesión"
+    BackgroundColor="#1B1525">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="28"
+            Spacing="22"
+            VerticalOptions="Center">
+
+            <Frame
+                Padding="24"
+                CornerRadius="30"
+                BackgroundColor="#8E5CF7">
+                <VerticalStackLayout Spacing="8">
+                    <Label
+                        Text="Bomboclead"
+                        FontSize="36"
+                        FontAttributes="Bold"
+                        TextColor="White"
+                        HorizontalOptions="Center" />
+
+                    <Label
+                        Text="Calendario menstrual inteligente"
+                        FontSize="16"
+                        TextColor="#F2EAFE"
+                        HorizontalTextAlignment="Center" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame
+                Padding="22"
+                CornerRadius="26"
+                BackgroundColor="#2A2138">
+                <VerticalStackLayout Spacing="16">
+
+                    <Label
+                        Text="Bienvenida 💜"
+                        FontSize="26"
+                        FontAttributes="Bold"
+                        TextColor="White"
+                        HorizontalOptions="Center" />
+
+                    <Entry
+                        Placeholder="Correo electrónico"
+                        Keyboard="Email"
+                        Text="{Binding UserEmail}"
+                        TextColor="White"
+                        PlaceholderColor="#BBAED0" />
+
+                    <Entry
+                        Placeholder="Contraseña"
+                        IsPassword="True"
+                        Text="{Binding Password}"
+                        TextColor="White"
+                        PlaceholderColor="#BBAED0" />
+
+                    <Button
+                        Text="Iniciar sesión"
+                        Command="{Binding LoginCommand}"
+                        BackgroundColor="#F06292"
+                        TextColor="White"
+                        CornerRadius="22"
+                        HeightRequest="54"
+                        FontAttributes="Bold" />
+
+                    <Button
+                        Text="Crear cuenta"
+                        Command="{Binding GoToRegisterCommand}"
+                        BackgroundColor="#2A2138"
+                        BorderColor="#8E5CF7"
+                        BorderWidth="1"
+                        TextColor="White"
+                        CornerRadius="22"
+                        HeightRequest="54" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <Label
+                Text="Tu bienestar, tus datos y tu ciclo en un solo lugar."
+                FontSize="13"
+                TextColor="#BBAED0"
+                HorizontalTextAlignment="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

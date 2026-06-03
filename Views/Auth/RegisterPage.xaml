@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Bomboclead.App.Views.Auth.RegisterPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="{Binding Title}"
+    BackgroundColor="#1B1525">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="28"
+            Spacing="22"
+            VerticalOptions="Center">
+
+            <Frame
+                Padding="24"
+                CornerRadius="30"
+                BackgroundColor="#8E5CF7">
+                <VerticalStackLayout Spacing="8">
+                    <Label
+                        Text="Crear cuenta"
+                        FontSize="34"
+                        FontAttributes="Bold"
+                        TextColor="White"
+                        HorizontalOptions="Center" />
+
+                    <Label
+                        Text="Empieza a registrar y entender tu ciclo."
+                        FontSize="15"
+                        TextColor="#F2EAFE"
+                        HorizontalTextAlignment="Center" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame
+                Padding="22"
+                CornerRadius="26"
+                BackgroundColor="#2A2138">
+                <VerticalStackLayout Spacing="16">
+
+                    <Label
+                        Text="Datos de acceso"
+                        FontSize="24"
+                        FontAttributes="Bold"
+                        TextColor="White"
+                        HorizontalOptions="Center" />
+
+                    <Entry
+                        Placeholder="Nombre o alias"
+                        Text="{Binding Name}"
+                        TextColor="White"
+                        PlaceholderColor="#BBAED0" />
+
+                    <Entry
+                        Placeholder="Correo electrónico"
+                        Keyboard="Email"
+                        Text="{Binding Email}"
+                        TextColor="White"
+                        PlaceholderColor="#BBAED0" />
+
+                    <Entry
+                        Placeholder="Contraseña"
+                        IsPassword="True"
+                        Text="{Binding Password}"
+                        TextColor="White"
+                        PlaceholderColor="#BBAED0" />
+                    <HorizontalStackLayout Spacing="10">
+                        <CheckBox
+                        IsChecked="{Binding UseBiometricLogin}"
+                        Color="#F06292" />
+
+                                        <Label
+                        Text="Permitir ingreso con huella después de iniciar sesión"
+                        TextColor="#D8CDE8"
+                        VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+
+                    <Label
+                        Text="{Binding ErrorMessage}"
+                        TextColor="#FFCDD2"
+                        IsVisible="{Binding HasError}" />
+
+                    <Button
+                        Text="Registrarme"
+                        Command="{Binding RegisterCommand}"
+                        BackgroundColor="#F06292"
+                        TextColor="White"
+                        CornerRadius="22"
+                        HeightRequest="54"
+                        FontAttributes="Bold" />
+
+                    <Button
+                        Text="Ya tengo una cuenta"
+                        Command="{Binding BackToLoginCommand}"
+                        BackgroundColor="#2A2138"
+                        BorderColor="#8E5CF7"
+                        BorderWidth="1"
+                        TextColor="White"
+                        CornerRadius="22"
+                        HeightRequest="54" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <Label
+                Text="Tu información se guardará de forma local en el dispositivo."
+                FontSize="13"
+                TextColor="#BBAED0"
+                HorizontalTextAlignment="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

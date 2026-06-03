@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Bomboclead.App.Views.Dashboard.DashboardPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Inicio"
+    BackgroundColor="#1B1525">
+
+    <Grid>
+        <ScrollView>
+            <VerticalStackLayout Padding="24" Spacing="18">
+
+                <Label
+                    Text="Hola, bienvenida 💜"
+                    FontSize="32"
+                    FontAttributes="Bold"
+                    TextColor="White" />
+
+                <Label
+                    Text="Acompañamos tu ciclo con predicción, bienestar e inteligencia artificial."
+                    FontSize="15"
+                    TextColor="#D8CDE8" />
+
+                <Frame Padding="20" CornerRadius="24" BackgroundColor="#8E5CF7">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="Próximo periodo estimado" TextColor="#F2EAFE" FontSize="15" />
+                        <Label Text="04 de junio de 2026" TextColor="White" FontSize="26" FontAttributes="Bold" />
+                        <Label Text="Predicción basada en tu ciclo promedio" TextColor="#E8DFFF" FontSize="13" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                    <Frame Padding="16" CornerRadius="22" BackgroundColor="#2A2138">
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="📊 Estado" FontSize="15" FontAttributes="Bold" TextColor="#D8CDE8" />
+                            <Label Text="Regular" FontSize="23" FontAttributes="Bold" TextColor="White" />
+                            <Label Text="Ciclo estable" FontSize="13" TextColor="#BBAED0" />
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame Grid.Column="1" Padding="16" CornerRadius="22" BackgroundColor="#2A2138">
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="🤖 IA" FontSize="15" FontAttributes="Bold" TextColor="#D8CDE8" />
+                            <Label Text="Activa" FontSize="23" FontAttributes="Bold" TextColor="White" />
+                            <Label Text="Bot disponible" FontSize="13" TextColor="#BBAED0" />
+                        </VerticalStackLayout>
+                    </Frame>
+                </Grid>
+
+                <Label
+                    Text="Accesos rápidos"
+                    FontSize="22"
+                    FontAttributes="Bold"
+                    TextColor="White"
+                    Margin="0,8,0,0" />
+
+                <Button Text="📅   Calendario"
+                        Clicked="OnCalendarClicked"
+                        BackgroundColor="#2A2138"
+                        TextColor="White"
+                        CornerRadius="18"
+                        HeightRequest="54" />
+
+                <Button Text="🔮   Predicciones"
+                        Clicked="OnPredictionsClicked"
+                        BackgroundColor="#2A2138"
+                        TextColor="White"
+                        CornerRadius="18"
+                        HeightRequest="54" />
+
+                <Button Text="📊   Estadísticas"
+                        Clicked="OnStatisticsClicked"
+                        BackgroundColor="#2A2138"
+                        TextColor="White"
+                        CornerRadius="18"
+                        HeightRequest="54" />
+
+                <Button Text="⚙️   Configuración"
+                        Clicked="OnSettingsClicked"
+                        BackgroundColor="#2A2138"
+                        TextColor="White"
+                        CornerRadius="18"
+                        HeightRequest="54" />
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Button
+            Text="🤖"
+            FontSize="28"
+            WidthRequest="70"
+            HeightRequest="70"
+            CornerRadius="35"
+            BackgroundColor="#8E5CF7"
+            TextColor="White"
+            HorizontalOptions="End"
+            VerticalOptions="End"
+            Margin="0,0,24,24"
+            Clicked="OnAiAssistantClicked" />
+    </Grid>
+</ContentPage>

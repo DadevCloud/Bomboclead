@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Bomboclead.App.Views.Tracking.DayDetailPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Detalle del día">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="20">
+
+            <Label
+                Text="Registro del día"
+                FontSize="28"
+                FontAttributes="Bold" />
+
+            <Label
+                Text="Aquí se registrará información diaria del ciclo menstrual."
+                FontSize="16" />
+
+            <CheckBox />
+            <Label Text="¿Día de periodo?" />
+
+            <Entry
+                Placeholder="Nivel de dolor, ejemplo: 1 a 10"
+                Keyboard="Numeric" />
+
+            <Entry
+                Placeholder="Síntomas principales" />
+
+            <Entry
+                Placeholder="Estado de ánimo" />
+
+            <Editor
+                Placeholder="Notas del día"
+                HeightRequest="120" />
+
+            <Button
+                Text="Guardar registro"
+                Clicked="OnSaveClicked" />
+
+            <Button
+                Text="Volver"
+                Clicked="OnBackClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

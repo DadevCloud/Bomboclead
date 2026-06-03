@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Bomboclead.App.Views.Splash.SplashPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#1B1525"
+    NavigationPage.HasNavigationBar="False">
+
+    <Grid Padding="30">
+
+        <VerticalStackLayout
+            Spacing="24"
+            VerticalOptions="Center"
+            HorizontalOptions="Center">
+
+            <Label
+                Text="💜"
+                FontSize="72"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="Bomboclead"
+                FontSize="42"
+                FontAttributes="Bold"
+                TextColor="White"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="Calendario menstrual inteligente"
+                FontSize="17"
+                TextColor="#F2EAFE"
+                HorizontalTextAlignment="Center" />
+
+            <BoxView
+                HeightRequest="1"
+                WidthRequest="180"
+                Color="#8E5CF7"
+                Margin="0,10,0,10" />
+
+            <Label
+                x:Name="StatusLabel"
+                Text="Iniciando sistema..."
+                FontSize="16"
+                TextColor="#D8CDE8"
+                HorizontalOptions="Center" />
+
+            <ProgressBar
+                x:Name="LoadingBar"
+                Progress="0"
+                WidthRequest="260"
+                ProgressColor="#F06292" />
+
+            <Label
+                Text="Tu bienestar, tu ciclo, tu información."
+                FontSize="14"
+                TextColor="#BBAED0"
+                HorizontalTextAlignment="Center"
+                Margin="0,40,0,0" />
+
+        </VerticalStackLayout>
+
+    </Grid>
+</ContentPage>

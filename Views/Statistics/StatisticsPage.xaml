@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Bomboclead.App.Views.Statistics.StatisticsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Estadísticas"
+    BackgroundColor="#1B1525">
+
+    <Grid>
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18">
+
+            <Frame Padding="20" CornerRadius="26" BackgroundColor="#8E5CF7">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="📊 Estadísticas personales"
+                           FontSize="30"
+                           FontAttributes="Bold"
+                           TextColor="White" />
+
+                    <Label Text="Visualiza tu regularidad, síntomas y seguimiento del ciclo."
+                           FontSize="15"
+                           TextColor="#F2EAFE" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button
+                Text="✨ Generar estadísticas"
+                BackgroundColor="#F06292"
+                TextColor="White"
+                CornerRadius="22"
+                HeightRequest="54"
+                FontAttributes="Bold"
+                Clicked="OnGenerateStatsClicked" />
+
+            <Frame Padding="18" CornerRadius="24" BackgroundColor="#2A2138">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="🩷 Resumen del ciclo"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           TextColor="White" />
+
+                    <Label x:Name="CycleAverageLabel" Text="Duración promedio del ciclo: pendiente" TextColor="#D8CDE8" />
+                    <Label x:Name="PeriodAverageLabel" Text="Duración promedio del periodo: pendiente" TextColor="#D8CDE8" />
+                    <Label x:Name="FrequentSymptomLabel" Text="Síntoma frecuente: pendiente" TextColor="#D8CDE8" />
+                    <Label x:Name="TotalCyclesLabel" Text="Ciclos registrados: pendiente" TextColor="#D8CDE8" />
+                    <Label x:Name="AnalysisLabel" Text="Análisis: pendiente" TextColor="#BBAED0" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Padding="18" CornerRadius="24" BackgroundColor="#2A2138">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="🌸 Gráfico de síntomas"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           TextColor="White" />
+
+                    <Label Text="Cansancio 40%" TextColor="#D8CDE8" />
+                    <ProgressBar x:Name="FatigueBar" Progress="0" ProgressColor="#F06292" />
+
+                    <Label Text="Cólicos 30%" TextColor="#D8CDE8" />
+                    <ProgressBar x:Name="CrampsBar" Progress="0" ProgressColor="#BA68C8" />
+
+                    <Label Text="Dolor de cabeza 20%" TextColor="#D8CDE8" />
+                    <ProgressBar x:Name="HeadacheBar" Progress="0" ProgressColor="#8E5CF7" />
+
+                    <Label Text="Cambios de ánimo 10%" TextColor="#D8CDE8" />
+                    <ProgressBar x:Name="MoodBar" Progress="0" ProgressColor="#9575CD" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Padding="18" CornerRadius="24" BackgroundColor="#2A2138">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="🔎 Indicadores del ciclo"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           TextColor="White" />
+
+                    <Label Text="Regularidad del ciclo 85%" TextColor="#D8CDE8" />
+                    <ProgressBar x:Name="RegularityBar" Progress="0" ProgressColor="#F06292" />
+
+                    <Label Text="Precisión de predicción 75%" TextColor="#D8CDE8" />
+                    <ProgressBar x:Name="PredictionBar" Progress="0" ProgressColor="#BA68C8" />
+
+                    <Label Text="Nivel de seguimiento 60%" TextColor="#D8CDE8" />
+                    <ProgressBar x:Name="TrackingBar" Progress="0" ProgressColor="#8E5CF7" />
+                </VerticalStackLayout>
+            </Frame>
+
+                <Button
+                Text="Volver"
+                BackgroundColor="#2A2138"
+                TextColor="White"
+                CornerRadius="18"
+                HeightRequest="52"
+                Clicked="OnBackClicked" />
+
+            </VerticalStackLayout>
+    </ScrollView>
+        <Button
+            Text="🤖"
+            FontSize="28"
+            WidthRequest="70"
+            HeightRequest="70"
+            CornerRadius="35"
+            BackgroundColor="#8E5CF7"
+            TextColor="White"
+            HorizontalOptions="End"
+            VerticalOptions="End"
+            Margin="0,0,24,24"
+            Clicked="OnAiAssistantClicked" />
+    </Grid>
+</ContentPage>

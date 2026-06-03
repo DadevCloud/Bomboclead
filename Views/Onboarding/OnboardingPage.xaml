@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Bomboclead.App.Views.Onboarding.OnboardingPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Perfil inicial">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="20">
+
+            <Label
+                Text="Configura tu perfil inicial"
+                FontSize="28"
+                FontAttributes="Bold" />
+
+            <Label
+                Text="Más adelante aquí registraremos información básica sobre tu ciclo menstrual."
+                FontSize="16" />
+
+            <Entry
+                Placeholder="Duración promedio del ciclo, ejemplo: 28"
+                Keyboard="Numeric" />
+
+            <Entry
+                Placeholder="Duración promedio del periodo, ejemplo: 5"
+                Keyboard="Numeric" />
+
+            <DatePicker />
+
+            <Button
+                Text="Continuar"
+                Clicked="OnContinueClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

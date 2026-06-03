@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Bomboclead.App.Views.Predictions.PredictionsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Predicciones"
+    BackgroundColor="#1B1525">
+
+    <Grid>
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18">
+
+            <Frame Padding="20" CornerRadius="26" BackgroundColor="#8E5CF7">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="🔮 Predicciones del ciclo"
+                           FontSize="30"
+                           FontAttributes="Bold"
+                           TextColor="White" />
+
+                    <Label Text="Calcula tu próximo periodo, ovulación y ventana fértil."
+                           FontSize="15"
+                           TextColor="#F2EAFE" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Padding="18" CornerRadius="24" BackgroundColor="#2A2138">
+                <VerticalStackLayout Spacing="14">
+
+                    <Label Text="🩷 Datos para calcular"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           TextColor="White" />
+
+                    <Label Text="Fecha de inicio del último periodo" TextColor="#D8CDE8" />
+                    <DatePicker x:Name="LastPeriodPicker" />
+
+                    <Label Text="Duración promedio del ciclo" TextColor="#D8CDE8" />
+                    <Entry
+                        x:Name="CycleLengthEntry"
+                        Placeholder="Ejemplo: 28"
+                        Keyboard="Numeric" />
+
+                    <Button
+                        Text="✨ Calcular predicción"
+                        BackgroundColor="#F06292"
+                        TextColor="White"
+                        CornerRadius="22"
+                        HeightRequest="54"
+                        FontAttributes="Bold"
+                        Clicked="OnCalculateClicked" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Padding="18" CornerRadius="24" BackgroundColor="#2A2138">
+                <VerticalStackLayout Spacing="10">
+
+                    <Label Text="📌 Resultado"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           TextColor="White" />
+
+                    <Label x:Name="NextPeriodLabel"
+                           Text="Próximo periodo estimado: pendiente"
+                           TextColor="#D8CDE8" />
+
+                    <Label x:Name="OvulationLabel"
+                           Text="Ovulación aproximada: pendiente"
+                           TextColor="#D8CDE8" />
+
+                    <Label x:Name="FertileDaysLabel"
+                           Text="Días fértiles: pendiente"
+                           TextColor="#D8CDE8" />
+
+                    <Label x:Name="MessageLabel"
+                           Text="Mensaje inteligente: pendiente"
+                           TextColor="#BBAED0" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+                <Button
+                Text="Volver"
+                BackgroundColor="#2A2138"
+                TextColor="White"
+                CornerRadius="18"
+                HeightRequest="52"
+                Clicked="OnBackClicked" />
+
+            </VerticalStackLayout>
+    </ScrollView>
+        <Button
+            Text="🤖"
+            FontSize="28"
+            WidthRequest="70"
+            HeightRequest="70"
+            CornerRadius="35"
+            BackgroundColor="#8E5CF7"
+            TextColor="White"
+            HorizontalOptions="End"
+            VerticalOptions="End"
+            Margin="0,0,24,24"
+            Clicked="OnAiAssistantClicked" />
+    </Grid>
+</ContentPage>

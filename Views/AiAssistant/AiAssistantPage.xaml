@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Bomboclead.App.Views.AiAssistant.AiAssistantPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Asistente IA">
+
+    <Grid Padding="20" RowDefinitions="Auto,*,Auto" RowSpacing="15">
+
+        <VerticalStackLayout Spacing="4">
+            <Label
+                Text="🤖 Asistente IA"
+                FontSize="28"
+                FontAttributes="Bold" />
+
+            <Label
+                Text="Bomboclead te acompaña con recomendaciones generales."
+                FontSize="14"
+                Opacity="0.8" />
+        </VerticalStackLayout>
+
+        <ScrollView
+            x:Name="ChatScrollView"
+            Grid.Row="1">
+
+            <VerticalStackLayout
+                x:Name="ChatContainer"
+                Spacing="12">
+
+                <Frame
+                    Padding="12"
+                    CornerRadius="18"
+                    BackgroundColor="#2D2D2D"
+                    HorizontalOptions="Start"
+                    MaximumWidthRequest="300">
+
+                    <Label
+                        Text="IA: Hola, soy tu asistente de apoyo. Puedes contarme cómo te sientes hoy."
+                        TextColor="White"
+                        FontSize="15" />
+                </Frame>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Grid
+            Grid.Row="2"
+            ColumnDefinitions="*,Auto"
+            ColumnSpacing="10">
+
+            <Editor
+                x:Name="MessageEditor"
+                Placeholder="Escribe tu mensaje..."
+                AutoSize="TextChanges"
+                HeightRequest="70" />
+
+            <Button
+                Grid.Column="1"
+                Text="➤"
+                FontSize="22"
+                WidthRequest="60"
+                HeightRequest="60"
+                CornerRadius="30"
+                Clicked="OnSendClicked" />
+        </Grid>
+
+    </Grid>
+</ContentPage>
